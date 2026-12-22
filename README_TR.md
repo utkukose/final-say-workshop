@@ -36,7 +36,7 @@ IEEE Senior Member, ACM Professional Member
 
 [utkukose@sdu.edu.tr](mailto:utkukose@sdu.edu.tr) | [utku.kose@und.edu](mailto:utku.kose@und.edu) | [ukose@up.edu.mx](mailto:ukose@up.edu.mx) | [utkukose@gmail.com](mailto:utkukose@gmail.com)
 
-**[Uygulamayı açınız](https://utkukose.github.io/final-say-NB-workshop/)** | [Tek kişilik deneme](https://utkukose.github.io/final-say-NB-workshop/solo.html) | [English README](README.md)
+**[Uygulamayı açınız](https://utkukose.github.io/final-say-workshop/)** | [Tek kişilik deneme](https://utkukose.github.io/final-say-workshop/solo.html) | [English README](README.md)
 
 </div>
 
@@ -152,7 +152,7 @@ Beş senaryo birlikte, her dilde 1,36 milyonu aşkın farklı metne olanak verme
 
 ## Uygulamanın çalıştırılması
 
-- **Tarayıcıda tek başına:** [solo.html](https://utkukose.github.io/final-say-NB-workshop/solo.html) sayfası, sunucu gerektirmeden Yazman atölyesini, bir görev haritasını ve maskeleme alıştırmasını sunar.
+- **Tarayıcıda tek başına:** [solo.html](https://utkukose.github.io/final-say-workshop/solo.html) sayfası, sunucu gerektirmeden Yazman atölyesini, bir görev haritasını ve maskeleme alıştırmasını sunar.
 - **Canlı oturum:** Sunum bilgisayarında `present.html` sayfasını açınız ve projeksiyona yansıtınız. Üst çubukta oda kodu yer alır. Katılımcılar QR kodu okutur ya da `join.html` sayfasını açıp kodu yazar. Oturum klavyeyle yönetilir. `→`, `Boşluk` ya da `PageDown` tuşu bir sonraki adıma geçer. `←` ya da `PageUp` tuşu bir adım geriye, `Shift + ←` ise önceki etkinliğe döner. Bu nedenle sunum kumandası da kullanılabilir. `S` tuşu yazım akışını hemen tamamlar. Üretken YZ nasıl yazar? bölümünde her kavram `→` tuşuyla açılır. Bu bölümde ve gösterimlerde `T` tuşu sıcaklığı, `N` tuşu seed değerini değiştirir. Beş seed değeri bölümünde `1` ile `5` arasındaki tuşlar ilgili sürümü tam boyutta açar. Yazman iş başında bölümünün görev adımında `1` ile `5` arasındaki tuşlar senaryoyu seçer; açıklama adımında ise `C` tuşu karşı olgusal karşılaştırmayı açar. `+` tuşu geri sayıma 15 saniye ekler, `M` tuşu sesi açar ya da kapatır. `A` tuşu katılımcıların seçtiği adları gizler ya da gösterir. `E` tuşu, üst çubuktaki Oturumu bitir düğmesi ya da kapanış ekranındaki düğme, onay alındıktan sonra oturumu bitirir. Bunun ardından telefonlarda oturumun sona erdiği gösterilir ve oda kodu yeni katılımlara kapanır. Sunum ekranında yeni oturum başlatma, giriş sayfasına dönme ve oturum verilerini indirme seçenekleri yer alır. Giriş sayfasındaki Yeni oturum başlat düğmesi yeni bir oda açar, Açık oturuma dön düğmesi ise o bilgisayarda açık kalan odaya devam eder. `Q` tuşu katılım kodunu gösterir, `L` tuşu dili değiştirir, `F` tuşu tam ekrana geçer, `H` tuşu tuşların listesini açar ve `X` tuşu odayı sıfırlar. Çevrimdışı modda eğitmen, Altı ay sonra bölümünde salonun seçtiği üç önleme tıklar.
 - **Sunucu:** `docker compose up -d --build` komutu sunucuyu `127.0.0.1:8091` adresinde başlatır. Ters vekil sunucu (reverse proxy) bunu HTTPS ile yayımlar. Ayrıntılar için [deploy/DEPLOY.md](deploy/DEPLOY.md) dosyasına bakınız.
 - **Yerel deneme:** `pip install -r server/requirements.txt` ve `python -m uvicorn server.app:app --port 8091` komutlarından sonra `http://localhost:8091/present.html` adresini açınız.
@@ -160,7 +160,7 @@ Beş senaryo birlikte, her dilde 1,36 milyonu aşkın farklı metne olanak verme
 
 ## Atıf
 
-Kose, U. (2026). *Final Say (Son Karar): A live, gamified workshop on generative AI in administrative processes* [Atölye materyalleri ve yazılım]. GitHub. https://github.com/utkukose/final-say-NB-workshop
+Kose, U. (2026). *Final Say (Son Karar): A live, gamified workshop on generative AI in administrative processes* [Atölye materyalleri ve yazılım]. GitHub. https://github.com/utkukose/final-say-workshop
 
 ## Lisans
 

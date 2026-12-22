@@ -9,12 +9,12 @@ Wants=network-online.target
 [Service]
 Type=simple
 DynamicUser=yes
-WorkingDirectory=/opt/final-say-NB-workshop
+WorkingDirectory=/opt/final-say-workshop
 Environment=PYTHONDONTWRITEBYTECODE=1
 Environment=PYTHONUNBUFFERED=1
 Environment=KARAR_ORIGINS=https://karar.utkukose.com,https://utkukose.github.io
 Environment=KARAR_MAX_PARTICIPANTS=400
-ExecStart=/opt/final-say-NB-workshop/.venv/bin/uvicorn server.app:app --host 127.0.0.1 --port 8091 --proxy-headers --forwarded-allow-ips 127.0.0.1
+ExecStart=/opt/final-say-workshop/.venv/bin/uvicorn server.app:app --host 127.0.0.1 --port 8091 --proxy-headers --forwarded-allow-ips 127.0.0.1
 Restart=on-failure
 RestartSec=3
 

@@ -24,7 +24,7 @@
     email: 'utkukose@sdu.edu.tr',
     orcid: '0000-0002-9652-6415',
     web: 'utkukose.com',
-    repo: 'https://github.com/utkukose/final-say-NB-workshop',
+    repo: 'https://github.com/utkukose/final-say-workshop',
     developer: 'SDÜ AIARC / YAZEM',
     devLogo: 'assets/img/aiarc-logo.png',
     university: L('Göller Bölgesi Üniversitesi', 'Göller Bölgesi University')

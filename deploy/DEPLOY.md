@@ -24,15 +24,15 @@ Get the code:
 
 ```bash
 sudo apt update && sudo apt install -y git python3-venv
-sudo git clone https://github.com/utkukose/final-say-NB-workshop.git /opt/final-say-NB-workshop
+sudo git clone https://github.com/utkukose/final-say-workshop.git /opt/final-say-workshop
 ```
 
-The release zip can be used instead: `sudo unzip final-say-NB-workshop.zip -d /opt`.
+The release zip can be used instead: `sudo unzip final-say-workshop.zip -d /opt`.
 
 ### 3a. With Docker
 
 ```bash
-cd /opt/final-say-NB-workshop
+cd /opt/final-say-workshop
 sudo docker compose up -d --build
 curl -s http://127.0.0.1:8091/api/health
 ```
@@ -42,7 +42,7 @@ curl -s http://127.0.0.1:8091/api/health
 Python 3.9 or later is enough.
 
 ```bash
-cd /opt/final-say-NB-workshop
+cd /opt/final-say-workshop
 sudo python3 -m venv .venv
 sudo .venv/bin/pip install -r server/requirements.txt
 sudo cp deploy/final-say.service /etc/systemd/system/
@@ -59,7 +59,7 @@ Use the web server that already answers on ports 80 and 443. Whatever the choice
 
   ```bash
   sudo apt install -y nginx certbot python3-certbot-nginx
-  sudo cp /opt/final-say-NB-workshop/deploy/nginx-karar.conf /etc/nginx/sites-available/karar.utkukose.com
+  sudo cp /opt/final-say-workshop/deploy/nginx-karar.conf /etc/nginx/sites-available/karar.utkukose.com
   sudo ln -s /etc/nginx/sites-available/karar.utkukose.com /etc/nginx/sites-enabled/
   sudo nginx -t && sudo systemctl reload nginx
   sudo certbot --nginx -d karar.utkukose.com --redirect
@@ -90,7 +90,7 @@ Synthetic answers must never be presented to an audience as real data. Start a f
 Rooms live in memory, so the server is updated or restarted only when no session is running.
 
 ```bash
-cd /opt/final-say-NB-workshop && sudo git pull
+cd /opt/final-say-workshop && sudo git pull
 sudo docker compose up -d --build      # with Docker
 sudo systemctl restart final-say       # without Docker
 ```

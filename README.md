@@ -36,7 +36,7 @@ IEEE Senior Member, ACM Professional Member
 
 [utkukose@sdu.edu.tr](mailto:utkukose@sdu.edu.tr) | [utku.kose@und.edu](mailto:utku.kose@und.edu) | [ukose@up.edu.mx](mailto:ukose@up.edu.mx) | [utkukose@gmail.com](mailto:utkukose@gmail.com)
 
-**[Open the application](https://utkukose.github.io/final-say-NB-workshop/)** | [Try it alone](https://utkukose.github.io/final-say-NB-workshop/solo.html) | [Türkçe README](README_TR.md)
+**[Open the application](https://utkukose.github.io/final-say-workshop/)** | [Try it alone](https://utkukose.github.io/final-say-workshop/solo.html) | [Türkçe README](README_TR.md)
 
 </div>
 
@@ -152,7 +152,7 @@ The five scenarios together allow more than 1.36 million distinct texts in each 
 
 ## Running the materials
 
-- **Alone, in the browser:** [solo.html](https://utkukose.github.io/final-say-NB-workshop/solo.html) offers the Yazman lab, a task map and a masking exercise without a server.
+- **Alone, in the browser:** [solo.html](https://utkukose.github.io/final-say-workshop/solo.html) offers the Yazman lab, a task map and a masking exercise without a server.
 - **Live session:** open `present.html` on the presenter's computer and project it. The top bar shows the room code. Participants scan the QR code or open `join.html` and type the code. The session is run from the keyboard. `→`, `Space` or `PageDown` moves forward, `←` or `PageUp` goes back one step and `Shift + ←` returns to the previous activity. A presentation clicker therefore works as well. `S` completes the streaming at once. In How generative AI writes, each concept opens with `→`. There and in the demonstrations, `T` changes the temperature and `N` changes the seed value. With the five seed values, keys `1` to `5` open a version at full size. On the task step of Yazman at work, keys `1` to `5` choose the scenario, and after its reveal, `C` opens the counterfactual comparison. `+` adds 15 seconds to the countdown and `M` turns the sound on or off. `A` hides or shows the names chosen by participants. `E`, the End the session button in the top bar or the button on the closing slide ends the session after a confirmation. The phones then show that the session has ended, and the room code takes no new participants. The presenter screen offers Start a new session, the start page and the session data. On the start page, Start a new session opens a new room and Return to the open session continues the room left open on that computer. `Q` shows the join code, `L` switches the language, `F` toggles full screen, `H` lists the keys and `X` resets the room. In offline mode, the presenter clicks the three measures the room chose in Six months later.
 - **Server:** `docker compose up -d --build` starts the server on `127.0.0.1:8091`. A reverse proxy publishes it over HTTPS. See [deploy/DEPLOY.md](deploy/DEPLOY.md).
 - **Local test:** `pip install -r server/requirements.txt` and `python -m uvicorn server.app:app --port 8091`, then open `http://localhost:8091/present.html`.
@@ -160,7 +160,7 @@ The five scenarios together allow more than 1.36 million distinct texts in each 
 
 ## Citing this workshop
 
-Kose, U. (2026). *Final Say (Son Karar): A live, gamified workshop on generative AI in administrative processes* [Workshop materials and software]. GitHub. https://github.com/utkukose/final-say-NB-workshop
+Kose, U. (2026). *Final Say (Son Karar): A live, gamified workshop on generative AI in administrative processes* [Workshop materials and software]. GitHub. https://github.com/utkukose/final-say-workshop
 
 ## License
 
